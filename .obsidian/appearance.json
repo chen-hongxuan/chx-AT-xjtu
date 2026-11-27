@@ -2,5 +2,6 @@
   "enabledCssSnippets": [
     "thmbox",
     "tikz-diagrams"
-  ]
+  ],
+  "showRibbon": true
 }
