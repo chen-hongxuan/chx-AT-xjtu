@@ -9,7 +9,7 @@
   {{ with .Params.tags }}
     <div class="tag-row">
       {{ range first 3 . }}
-        <a class="tag-pill" href="{{ printf "tags/%s/" . | relURL }}">{{ partial "tag-name.html" . }}</a>
+        <a class="tag-pill" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ partial "tag-name.html" . }}</a>
       {{ end }}
     </div>
   {{ end }}

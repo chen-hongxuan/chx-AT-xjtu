@@ -7,7 +7,7 @@
       {{ with .Params.tags }}
         <nav class="tag-row" aria-label="本文标签">
           {{ range . }}
-            <a class="tag-pill" href="{{ printf "tags/%s/" . | relURL }}">{{ partial "tag-name.html" . }}</a>
+            <a class="tag-pill" href="{{ printf "tags/%s/" (. | urlize) | relURL }}">{{ partial "tag-name.html" . }}</a>
           {{ end }}
         </nav>
       {{ end }}

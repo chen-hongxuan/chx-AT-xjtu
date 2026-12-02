@@ -9,6 +9,8 @@ nodes:
             title: Logic
           - id: category-theory
             title: Category Theory
+          - id: TypeThry
+            title: Type Theory
       - id: middleschool
         title: 中学的陈年旧账
   - id: xcpcoi
